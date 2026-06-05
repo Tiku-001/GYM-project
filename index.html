@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IronFit Gym</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <header>
+        <nav>
+            <h1>IronFit Gym</h1>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#plans">Plans</a></li>
+                <li><a href="#trainers">Trainers</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button>Join Now</button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home">
+        <h2>Transform Your Body, Transform Your Life</h2>
+        <p>
+            Train with professional coaches and achieve your fitness goals faster.
+        </p>
+       <a href="#contact">
+    <button>Join Today</button>
+</a>
+        <a href="#plans">
+    <button>View Plans</button>
+</a>
+    </section>
+
+    <!-- Stats Section -->
+    <section id="stats">
+        <div>
+            <h3 class="counter" data-target="500">0</h3>
+            <p>Members</p>
+        </div>
+
+        <div>
+            <h3 class="counter" data-target="20">0</h3>
+            <p>Trainers</p>
+        </div>
+
+        <div>
+            <h3 class="counter" data-target="10">0</h3>
+            <p>Years Experience</p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Us</h2>
+        <p>
+            IronFit Gym is dedicated to helping people achieve their fitness goals.
+            We provide modern equipment, certified trainers, and customized workout programs.
+        </p>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section id="features">
+        <h2>Why Choose Us?</h2>
+
+        <div>
+            <h3>Certified Trainers</h3>
+            <p>Experienced fitness experts.</p>
+        </div>
+
+        <div>
+            <h3>Modern Equipment</h3>
+            <p>Latest machines and workout tools.</p>
+        </div>
+
+        <div>
+            <h3>Nutrition Guidance</h3>
+            <p>Personalized diet plans.</p>
+        </div>
+
+        <div>
+            <h3>Flexible Timing</h3>
+            <p>Open early morning to late night.</p>
+        </div>
+    </section>
+
+    <!-- Membership Plans -->
+    <section id="plans">
+        <h2>Membership Plans</h2>
+
+        <div>
+            <h3>Basic</h3>
+            <p>₹999 / Month</p>
+            <ul>
+                <li>Gym Access</li>
+                <li>Locker Facility</li>
+            </ul>
+        </div>
+
+        <div>
+            <h3>Standard</h3>
+            <p>₹1999 / Month</p>
+            <ul>
+                <li>Gym Access</li>
+                <li>Cardio Zone</li>
+                <li>Diet Guidance</li>
+            </ul>
+        </div>
+
+        <div>
+            <h3>Premium</h3>
+            <p>₹3499 / Month</p>
+            <ul>
+                <li>Personal Trainer</li>
+                <li>Diet Plan</li>
+                <li>All Facilities</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Trainers -->
+    <section id="trainers">
+        <h2>Meet Our Trainers</h2>
+
+        <div>
+            <h3>Rahul Sharma</h3>
+            <p>Strength Coach</p>
+        </div>
+
+        <div>
+            <h3>Aman Singh</h3>
+            <p>Personal Trainer</p>
+        </div>
+
+        <div>
+            <h3>Priya Verma</h3>
+            <p>Nutrition Expert</p>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials">
+        <h2>What Our Members Say</h2>
+
+        <blockquote>
+            "Lost 10 kg in 4 months. Amazing trainers and great environment."
+        </blockquote>
+
+        <blockquote>
+            "Best gym experience I've ever had."
+        </blockquote>
+    </section>
+    <section id="bmi">
+
+        <h2>BMI Calculator</h2>
+
+        <input type="number" id="weight" placeholder="Weight (kg)">
+
+        <input type="number" id="height" placeholder="Height (cm)">
+
+        <button onclick="calculateBMI()">
+            Calculate BMI
+        </button>
+
+        <h3 id="result"></h3>
+
+    </section>
+    <!-- Contact -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+
+        <form>
+            <input type="text" placeholder="Your Name">
+            <input type="email" placeholder="Your Email">
+            <input type="tel" placeholder="Phone Number">
+            <textarea placeholder="Your Message"></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h3>IronFit Gym</h3>
+        <p>Transforming lives through fitness.</p>
+
+        <p>Email: info@ironfitgym.com</p>
+        <p>Phone: +91 9876543210</p>
+
+        <p>© 2026 IronFit Gym. All Rights Reserved.</p>
+    </footer>
+
+</body>
+
+</html>
